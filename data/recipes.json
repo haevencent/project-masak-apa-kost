@@ -1,0 +1,306 @@
+{
+  "ingredients": [
+    { "id": "nasi",         "label": "Nasi",              "group": "Karbohidrat" },
+    { "id": "mie_instan",   "label": "Mie Instan",        "group": "Karbohidrat" },
+    { "id": "pasta",        "label": "Pasta / Spaghetti", "group": "Karbohidrat" },
+
+    { "id": "ayam",         "label": "Ayam",              "group": "Protein" },
+    { "id": "telur",        "label": "Telur",             "group": "Protein" },
+    { "id": "sosis",        "label": "Sosis",             "group": "Protein" },
+    { "id": "tahu",         "label": "Tahu",              "group": "Protein" },
+
+    { "id": "keju",         "label": "Keju",              "group": "Olahan Susu" },
+    { "id": "susu_uht",     "label": "Susu UHT",          "group": "Olahan Susu" },
+
+    { "id": "bawang_putih", "label": "Bawang Putih",      "group": "Bumbu & Saus" },
+    { "id": "bawang_merah", "label": "Bawang Merah",      "group": "Bumbu & Saus" },
+    { "id": "cabai",        "label": "Cabai",             "group": "Bumbu & Saus" },
+    { "id": "kecap_manis",  "label": "Kecap Manis",       "group": "Bumbu & Saus" },
+    { "id": "saus_tomat",   "label": "Saus Tomat",        "group": "Bumbu & Saus" }
+  ],
+  "recipes": [
+    {
+      "id": 1,
+      "name": "Spaghetti Aglio Olio",
+      "category": "Pasta",
+      "time": "20 menit",
+      "image": "https://plus.unsplash.com/premium_photo-1725470047107-1b87c0ef0781?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "ingredients": ["pasta", "bawang_putih", "cabai"],
+      "ingredientDetails": [
+        { "id": "pasta",        "label": "Spaghetti",              "amount": "150g" },
+        { "id": "bawang_putih", "label": "Bawang Putih",           "amount": "5 siung, iris tipis" },
+        { "id": "cabai",        "label": "Cabai Merah Kering",     "amount": "1–2 buah, remukkan kasar" },
+        { "id": "_minyak",      "label": "Minyak Zaitun / Goreng", "amount": "4 sdm" },
+        { "id": "_garam",       "label": "Garam & Merica",         "amount": "secukupnya" },
+        { "id": "_peterseli",   "label": "Daun Peterseli",         "amount": "segenggam, cincang (opsional)" }
+      ],
+      "steps": [
+        "Didihkan air secukupnya dengan 1 sdt garam, masukkan spaghetti, lalu rebus 8–10 menit dengan api besar hingga al dente. Sisihkan 1 cangkir air rebusan sebelum pasta ditiriskan agar saus mudah menyatu nanti.",
+        "Sementara pasta direbus, panaskan 4 sdm minyak di wajan lebar dengan api kecil. Tumis irisan bawang putih selama 3–4 menit perlahan hingga kuning keemasan. Jangan besarkan api agar bawang tidak gosong dan pahit.",
+        "Masukkan cabai kering, aduk 30 detik di api kecil hingga aromanya harum. Angkat wajan sebentar dari kompor agar bawang tidak gosong.",
+        "Masukkan spaghetti yang sudah ditiriskan ke wajan, lalu naikkan ke api sedang. Tuang 3–4 sdm air rebusan pasta dan aduk cepat menggunakan penjepit makanan agar minyak dan air menyatu melapisi pasta.",
+        "Tambahkan garam dan merica secukupnya. Aduk terus selama 1 menit di api sedang hingga pasta mengilap dan tidak kering.",
+        "Taburi peterseli cincang, aduk sebentar, lalu angkat dari kompor. Sajikan di piring hangat agar pasta tidak cepat menggumpal.",
+        "Hidangkan selagi hangat, tambahkan parutan keju di atasnya jika ada."
+      ],
+      "sourceName": "Serious Eats",
+      "sourceUrl": "https://www.seriouseats.com"
+    },
+    {
+      "id": 2,
+      "name": "Spaghetti Bolognese",
+      "category": "Pasta",
+      "time": "35 menit",
+      "image": "https://images.unsplash.com/photo-1784649667262-fd1bb54c384f?w=1400&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "ingredients": ["pasta", "saus_tomat", "bawang_putih", "bawang_merah"],
+      "ingredientDetails": [
+        { "id": "pasta",        "label": "Spaghetti",      "amount": "150g" },
+        { "id": "saus_tomat",   "label": "Saus Tomat",     "amount": "200ml" },
+        { "id": "bawang_putih", "label": "Bawang Putih",   "amount": "4 siung, cincang" },
+        { "id": "bawang_merah", "label": "Bawang Merah",   "amount": "5 siung, cincang halus" },
+        { "id": "_gula",        "label": "Gula Pasir",     "amount": "½ sdt" },
+        { "id": "_garam",       "label": "Garam & Merica", "amount": "secukupnya" },
+        { "id": "_minyak",      "label": "Minyak Goreng",  "amount": "2 sdm" }
+      ],
+      "steps": [
+        "Panaskan 2 sdm minyak di panci atau wajan cekung dengan api sedang. Tumis bawang merah dan bawang putih cincang selama 3–4 menit hingga layu dan harum.",
+        "Tuang saus tomat, tambahkan 100ml air, ½ sdt gula pasir, garam, dan merica. Aduk rata hingga mendidih dengan api besar.",
+        "Setelah mendidih, kecilkan api. Masak saus tanpa ditutup selama 15–20 menit sambil sesekali diaduk hingga mengental.",
+        "Sambil menunggu saus mengental, rebus spaghetti di air garam mendidih selama 8–10 menit hingga al dente, lalu tiriskan.",
+        "Cicipi saus dan koreksi rasanya: tambahkan garam jika kurang gurih, atau sedikit gula jika terasa terlalu asam.",
+        "Tata spaghetti di piring, lalu siram saus Bolognese di atasnya agar tekstur pasta tetap kenyal saat disajikan.",
+        "Taburi keju parut sesuai selera dan sajikan selagi panas."
+      ],
+      "sourceName": "Sajian Sedap",
+      "sourceUrl": "https://www.sajiansedap.grid.id"
+    },
+    {
+      "id": 3,
+      "name": "Indomie Carbonara Creamy",
+      "category": "Mie",
+      "time": "15 menit",
+      "image": "https://storage.googleapis.com/bakingworld-web-production/uploads/media/content_banner/banner-mie-1709895049956.jpg",
+      "ingredients": ["mie_instan", "telur", "susu_uht"],
+      "ingredientDetails": [
+        { "id": "mie_instan", "label": "Mie Instan",           "amount": "1 bungkus (beserta bumbu)" },
+        { "id": "telur",      "label": "Telur Ayam",           "amount": "2 butir" },
+        { "id": "susu_uht",   "label": "Susu UHT Full Cream",  "amount": "100ml" },
+        { "id": "keju",       "label": "Keju Cheddar",         "amount": "2 sdm, parut (opsional)" },
+        { "id": "sosis",      "label": "Sosis",                "amount": "2 buah, iris tipis (opsional)" },
+        { "id": "_mentega",   "label": "Mentega / Margarin",   "amount": "1 sdt" },
+        { "id": "_garam",     "label": "Garam & Merica Hitam", "amount": "secukupnya" }
+      ],
+      "steps": [
+        "Rebus mie instan dalam air mendidih selama 2 menit saja agar tidak lembek saat dimasak kembali. Tiriskan mie dan sisihkan bumbu kemasannya.",
+        "Kocok 2 butir telur bersama 100ml susu UHT dan sedikit merica hitam di dalam mangkuk hingga tercampur rata.",
+        "Lelehkan 1 sdt mentega di wajan antilengket dengan api kecil. Tumis irisan sosis selama 1 menit hingga agak kecokelatan, lalu geser ke pinggir wajan.",
+        "Tuang campuran telur dan susu ke tengah wajan, aduk perlahan dengan spatula di api kecil seperti membuat telur orak-arik lembut. Jangan sampai menggumpal padat.",
+        "Saat campuran telur mulai mengental (sekitar 1–2 menit), masukkan mie dan setengah bungkus bumbu mie instan. Aduk cepat hingga semua mie terbalut saus creamy.",
+        "Taburi keju parut, aduk selama 30 detik di api kecil hingga keju meleleh. Cicipi terlebih dahulu sebelum menambah garam karena bumbu mie sudah asin.",
+        "Angkat dari kompor dan sajikan segera di mangkuk dengan taburan lada hitam di atasnya."
+      ],
+      "sourceName": "Cookpad Indonesia",
+      "sourceUrl": "https://cookpad.com/id"
+    },
+    {
+      "id": 4,
+      "name": "Chicken Katsu Sederhana",
+      "category": "Ayam",
+      "time": "30 menit",
+      "image": "https://images.unsplash.com/photo-1677743540715-d4fe04852225?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "ingredients": ["ayam", "telur"],
+      "ingredientDetails": [
+        { "id": "ayam",       "label": "Dada Ayam",           "amount": "1 buah (±200g), pipihkan" },
+        { "id": "telur",      "label": "Telur Ayam",          "amount": "1 butir, kocok lepas" },
+        { "id": "_tptg",      "label": "Tepung Terigu",       "amount": "3 sdm" },
+        { "id": "_tproti",    "label": "Tepung Roti / Panko", "amount": "5 sdm" },
+        { "id": "_garam",     "label": "Garam & Merica",      "amount": "secukupnya" },
+        { "id": "saus_tomat", "label": "Saus Tomat",          "amount": "untuk cocolan (opsional)" },
+        { "id": "_minyak",    "label": "Minyak Goreng",       "amount": "secukupnya untuk menggoreng" }
+      ],
+      "steps": [
+        "Pipihkan dada ayam dengan memukulnya perlahan menggunakan punggung pisau atau ulekan hingga ketebalannya merata sekitar 1 cm agar matang sempurna sampai ke dalam.",
+        "Lumuri kedua sisi ayam dengan garam dan merica secukupnya, lalu diamkan selama 5 menit agar bumbu meresap.",
+        "Siapkan 3 wadah terpisah: tepung terigu, kocokan telur, dan tepung roti. Baluri ayam dengan tepung terigu hingga rata, celupkan ke kocokan telur, lalu gulingkan ke tepung roti sambil ditekan perlahan agar menempel sempurna.",
+        "Panaskan minyak goreng yang cukup banyak di wajan dengan api sedang. Tes panas minyak dengan menjatuhkan sedikit tepung roti—jika langsung mengapung dan berbuih, minyak sudah siap.",
+        "Goreng ayam selama 4–5 menit pada satu sisi tanpa dibolak-balik dengan api sedang, lalu balik dan goreng 3–4 menit lagi hingga kedua sisinya berwarna kuning keemasan.",
+        "Angkat ayam dan tiriskan di atas tisu dapur selama 2 menit agar minyak berlebih terserap dan lapisan tepung rotinya tetap renyah saat dipotong.",
+        "Potong ayam melintang dengan pisau tajam, tata di piring, dan sajikan bersama nasi hangat serta saus tomat."
+      ],
+      "sourceName": "Endeus.tv",
+      "sourceUrl": "https://www.endeus.tv"
+    },
+    {
+      "id": 5,
+      "name": "Nasi Goreng Sosis Telur",
+      "category": "Nasi",
+      "time": "15 menit",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz_1yRm0diPI5ns0GiEc5fbqDMwCgJYQcw6C4U39hO3T-xOTWww4YePMU6&s=10",
+      "ingredients": ["nasi", "telur", "sosis", "kecap_manis", "bawang_putih", "bawang_merah"],
+      "ingredientDetails": [
+        { "id": "nasi",         "label": "Nasi Putih",           "amount": "2 piring (±300g), nasi dingin" },
+        { "id": "telur",        "label": "Telur Ayam",           "amount": "2 butir" },
+        { "id": "sosis",        "label": "Sosis Sapi / Ayam",    "amount": "3 buah, iris serong ½ cm" },
+        { "id": "kecap_manis",  "label": "Kecap Manis",          "amount": "2 sdm" },
+        { "id": "bawang_putih", "label": "Bawang Putih",         "amount": "3 siung, cincang halus" },
+        { "id": "bawang_merah", "label": "Bawang Merah",         "amount": "4 siung, iris tipis" },
+        { "id": "cabai",        "label": "Cabai Merah Keriting", "amount": "2 buah, iris serong (opsional)" },
+        { "id": "_minyak",      "label": "Minyak Goreng",        "amount": "2 sdm" },
+        { "id": "_garam",       "label": "Garam & Merica",       "amount": "secukupnya" }
+      ],
+      "steps": [
+        "Panaskan 2 sdm minyak di wajan dengan api besar selama 30 detik hingga benar-benar panas agar nasi goreng tidak lembek.",
+        "Kecilkan ke api sedang, tumis bawang merah dan bawang putih selama 1–2 menit hingga harum dan agak kecokelatan.",
+        "Masukkan irisan sosis dan cabai, tumis dengan api besar selama 1 menit hingga pinggiran sosis kecokelatan.",
+        "Sisihkan tumisan ke pinggir wajan, lalu pecahkan telur di tengah wajan. Diamkan 20 detik sebelum diorak-arik hingga setengah matang.",
+        "Masukkan nasi putih (remas-remas dulu jika menggumpal), lalu aduk cepat bersama semua bahan di api besar selama 2 menit hingga butiran nasi terpisah.",
+        "Tuang 2 sdm kecap manis, tambahkan garam dan merica secukupnya, lalu aduk rata selama 30 detik hingga warna nasi merata.",
+        "Koreksi rasa, angkat dari kompor, dan sajikan hangat bersama kerupuk."
+      ],
+      "sourceName": "Sajian Sedap",
+      "sourceUrl": "https://www.sajiansedap.grid.id"
+    },
+    {
+      "id": 6,
+      "name": "Tahu Crispy Cabai Garam",
+      "category": "Vegetarian",
+      "time": "20 menit",
+      "image": "https://asset.kompas.com/crops/DAX2LMwbx1AVX6Y0Ea9Fq_YcHeQ=/0x342:665x785/1200x800/data/photo/2021/01/17/6003c30bcebe8.jpg",
+      "ingredients": ["tahu", "cabai", "bawang_putih", "bawang_merah"],
+      "ingredientDetails": [
+        { "id": "tahu",         "label": "Tahu Putih / Kuning", "amount": "2 papan (±300g), potong dadu 2×2 cm" },
+        { "id": "cabai",        "label": "Cabai Hijau / Merah", "amount": "5 buah, iris serong" },
+        { "id": "bawang_putih", "label": "Bawang Putih",        "amount": "5 siung, iris tipis" },
+        { "id": "bawang_merah", "label": "Bawang Merah",        "amount": "6 siung, iris tipis" },
+        { "id": "_garam",       "label": "Garam",               "amount": "1½ sdt" },
+        { "id": "_minyak",      "label": "Minyak Goreng",       "amount": "secukupnya untuk menggoreng & menumis" }
+      ],
+      "steps": [
+        "Potong tahu berbentuk dadu 2×2 cm, lalu tepuk-tepuk hingga kering menggunakan tisu dapur agar tahu lebih garing dan minyak tidak meletup saat digoreng.",
+        "Panaskan minyak goreng yang cukup banyak dengan api sedang. Goreng tahu tanpa ditumpuk selama 5–6 menit hingga seluruh sisinya kuning keemasan dan berkulit garing, lalu tiriskan.",
+        "Kurangi minyak di wajan hingga tersisa sekitar 2 sdm, lalu panaskan kembali dengan api sedang.",
+        "Tumis irisan bawang putih dan bawang merah selama 2–3 menit sambil terus diaduk hingga kecokelatan dan renyah.",
+        "Masukkan irisan cabai, tumis selama 1 menit lagi di api sedang hingga cabai layu dan harum.",
+        "Masukkan tahu goreng dan taburkan 1½ sdt garam, lalu aduk cepat di api besar selama 30 detik hingga bumbu tercampur rata.",
+        "Angkat dan sajikan segera selagi hangat agar teksturnya tetap renyah."
+      ],
+      "sourceName": "Masak Apa Hari Ini",
+      "sourceUrl": "https://www.masakapaharini.com"
+    },
+    {
+      "id": 7,
+      "name": "Omelette Keju Sosis",
+      "category": "Telur",
+      "time": "10 menit",
+      "image": "https://www.eatbetter.app/_next/image?url=https%3A%2F%2Fcdn.eatbetter.app%2Featbetter-cdn%2Ffood-images%2Fsosisli-kasarli-omlet-1790312675333.webp&w=1080&q=75",
+      "ingredients": ["telur", "keju", "sosis"],
+      "ingredientDetails": [
+        { "id": "telur",    "label": "Telur Ayam",         "amount": "3 butir" },
+        { "id": "keju",     "label": "Keju Cheddar",       "amount": "30g, parut kasar" },
+        { "id": "sosis",    "label": "Sosis",              "amount": "2 buah, iris tipis" },
+        { "id": "susu_uht", "label": "Susu UHT",           "amount": "2 sdm (opsional, agar lebih lembut)" },
+        { "id": "_mentega", "label": "Mentega / Margarin", "amount": "1 sdt" },
+        { "id": "_garam",   "label": "Garam & Merica",     "amount": "sejumput" }
+      ],
+      "steps": [
+        "Pecahkan 3 butir telur ke dalam mangkuk, tambahkan 2 sdm susu UHT, sejumput garam, dan merica. Kocok lepas dengan garpu selama 30 detik hingga rata.",
+        "Panaskan wajan antilengket dengan api sedang, masukkan 1 sdt mentega, dan biarkan meleleh hingga berbuih.",
+        "Tumis irisan sosis selama 30 detik di wajan yang sama, lalu ratakan posisinya.",
+        "Tuang kocokan telur ke seluruh permukaan wajan. Masak dengan api kecil selama 20–30 detik tanpa diaduk hingga bagian pinggir mulai memadat.",
+        "Saat permukaan atas telur masih setengah matang, taburi keju parut dan sosis di separuh bagian telur agar keju meleleh terkena panas telur.",
+        "Lipat sisi telur yang polos menutupi bagian isian, tekan perlahan dengan spatula, dan masak 20–30 detik lagi hingga keju meleleh sempurna.",
+        "Pindahkan ke piring dan sajikan segera selagi bagian luarnya matang dan bagian dalamnya tetap lembut."
+      ],
+      "sourceName": "Endeus.tv",
+      "sourceUrl": "https://www.endeus.tv"
+    },
+    {
+      "id": 8,
+      "name": "Ayam Kecap Bawang",
+      "category": "Ayam",
+      "time": "25 menit",
+      "image": "https://img-global.cpcdn.com/recipes/94e3c40d620341ab/680x781cq80/ayam-kecap-bawang-bombay-foto-resep-utama.jpg",
+      "ingredients": ["ayam", "kecap_manis", "bawang_putih", "bawang_merah"],
+      "ingredientDetails": [
+        { "id": "ayam",         "label": "Ayam (paha / dada)", "amount": "400g, potong-potong" },
+        { "id": "kecap_manis",  "label": "Kecap Manis",        "amount": "3 sdm" },
+        { "id": "bawang_putih", "label": "Bawang Putih",       "amount": "5 siung, geprek dan cincang" },
+        { "id": "bawang_merah", "label": "Bawang Merah",       "amount": "7 siung, iris tipis" },
+        { "id": "cabai",        "label": "Cabai Merah",        "amount": "3 buah, belah dua (opsional)" },
+        { "id": "_minyak",      "label": "Minyak Goreng",      "amount": "3 sdm" },
+        { "id": "_garam",       "label": "Garam & Merica",     "amount": "secukupnya" },
+        { "id": "_air",         "label": "Air",                "amount": "100ml" }
+      ],
+      "steps": [
+        "Lumuri potongan ayam dengan garam dan merica, diamkan 5 menit. Panaskan 3 sdm minyak di wajan lebar dengan api besar.",
+        "Goreng ayam selama 4–5 menit pada satu sisi hingga kecokelatan, lalu balik dan goreng 3 menit lagi di sisi lainnya. Angkat dan sisihkan.",
+        "Kurangi minyak di wajan hingga tersisa sekitar 1 sdm, lalu tumis irisan bawang merah dengan api sedang selama 2 menit hingga layu.",
+        "Masukkan bawang putih cincang dan cabai, tumis 1 menit lagi hingga harum dan matang.",
+        "Masukkan kembali ayam goreng ke wajan, tuang 3 sdm kecap manis dan 100ml air, lalu aduk rata hingga mendidih di api besar.",
+        "Setelah mendidih, kecilkan ke api sedang dan masak selama 8–10 menit sambil sesekali dibalik hingga kuah menyusut, mengental, dan meresap ke ayam.",
+        "Koreksi rasa sebelum diangkat, lalu sajikan dengan nasi putih hangat."
+      ],
+      "sourceName": "Sajian Sedap",
+      "sourceUrl": "https://www.sajiansedap.grid.id"
+    },
+    {
+      "id": 9,
+      "name": "Orak-Arik Telur Tahu",
+      "category": "Telur",
+      "time": "12 menit",
+      "image": "https://asset.kompas.com/crops/dx4rhOWqZZPfvcOPZN-a2gLroT4=/0x0:993x662/1200x800/data/photo/2020/08/25/5f45400575b72.jpg",
+      "ingredients": ["telur", "tahu", "bawang_merah", "bawang_putih"],
+      "ingredientDetails": [
+        { "id": "telur",        "label": "Telur Ayam",     "amount": "3 butir, kocok lepas" },
+        { "id": "tahu",         "label": "Tahu Putih",     "amount": "1 papan (±150g), potong dadu 1×1 cm" },
+        { "id": "bawang_merah", "label": "Bawang Merah",   "amount": "4 siung, iris tipis" },
+        { "id": "bawang_putih", "label": "Bawang Putih",   "amount": "3 siung, cincang" },
+        { "id": "cabai",        "label": "Cabai Hijau",    "amount": "3 buah, iris serong (opsional)" },
+        { "id": "kecap_manis",  "label": "Kecap Manis",    "amount": "1 sdm (opsional)" },
+        { "id": "_minyak",      "label": "Minyak Goreng",  "amount": "2 sdm" },
+        { "id": "_garam",       "label": "Garam & Merica", "amount": "secukupnya" }
+      ],
+      "steps": [
+        "Panaskan 2 sdm minyak di wajan dengan api sedang. Tumis bawang merah, bawang putih, dan cabai selama 2 menit hingga harum.",
+        "Masukkan potongan dadu tahu, biarkan selama 1–2 menit tanpa diaduk agar bagian bawahnya berkulit kecokelatan dan tidak mudah hancur.",
+        "Balik tahu perlahan dengan spatula, lalu masak 1 menit lagi hingga sisi sebaliknya ikut matang.",
+        "Tuang kocokan telur merata ke seluruh wajan, diamkan 20–30 detik di api sedang hingga bagian pinggirnya mulai memadat.",
+        "Orak-arik perlahan dengan melipat telur dari pinggir ke tengah agar teksturnya tetap lembut dan tidak hancur terlalu halus.",
+        "Tambahkan garam, merica, serta 1 sdm kecap manis jika suka. Aduk rata dan angkat saat telur masih tampak sedikit lembap agar tidak kering.",
+        "Sajikan segera dengan nasi putih hangat dan taburan bawang goreng."
+      ],
+      "sourceName": "Masak Apa Hari Ini",
+      "sourceUrl": "https://www.masakapaharini.com"
+    },
+    {
+      "id": 10,
+      "name": "Pasta Sosis Pedas",
+      "category": "Pasta",
+      "time": "20 menit",
+      "image": "https://awsimages.detik.net.id/community/media/visual/2021/09/05/resep-spaghetti-sosis-pedas_43.jpeg?w=1200",
+      "ingredients": ["pasta", "sosis", "cabai", "bawang_putih", "saus_tomat"],
+      "ingredientDetails": [
+        { "id": "pasta",        "label": "Penne / Spaghetti",      "amount": "150g" },
+        { "id": "sosis",        "label": "Sosis",                  "amount": "3 buah, iris serong ½ cm" },
+        { "id": "cabai",        "label": "Cabai Merah Keriting",   "amount": "3 buah, iris halus" },
+        { "id": "bawang_putih", "label": "Bawang Putih",           "amount": "4 siung, cincang" },
+        { "id": "saus_tomat",   "label": "Saus Tomat",             "amount": "150ml" },
+        { "id": "keju",         "label": "Keju Parut",             "amount": "2 sdm (opsional)" },
+        { "id": "_minyak",      "label": "Minyak Zaitun / Goreng", "amount": "2 sdm" },
+        { "id": "_gula",        "label": "Gula Pasir",             "amount": "½ sdt" },
+        { "id": "_garam",       "label": "Garam & Merica",         "amount": "secukupnya" }
+      ],
+      "steps": [
+        "Rebus pasta dalam air garam mendidih dengan api besar selama 8–10 menit hingga al dente. Sisihkan ½ cangkir air rebusannya, lalu tiriskan pasta.",
+        "Panaskan 2 sdm minyak di wajan lebar dengan api sedang. Tumis irisan sosis selama 2–3 menit hingga agak kecokelatan, lalu angkat dan sisihkan.",
+        "Di sisa minyak yang sama, tumis bawang putih cincang dan irisan cabai selama 1–2 menit dengan api sedang hingga harum.",
+        "Tuang saus tomat, tambahkan ½ sdt gula pasir dan sedikit garam, lalu aduk hingga mendidih.",
+        "Kecilkan ke api sedang dan masak saus selama 3–4 menit hingga mengental. Jika terlalu kental, tuang sedikit air rebusan pasta yang sudah disisihkan.",
+        "Masukkan kembali sosis dan pasta yang sudah ditiriskan, lalu aduk rata selama 1–2 menit hingga seluruh pasta terbalut saus.",
+        "Koreksi rasa, angkat dari kompor, dan sajikan di piring saji dengan taburan keju parut."
+      ],
+      "sourceName": "Cookpad Indonesia",
+      "sourceUrl": "https://cookpad.com/id"
+    }
+  ]
+}
