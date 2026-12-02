@@ -256,13 +256,34 @@ function mountCookMode(steps, container) {
   render();
 }
 
+let cachedVoices = [];
+
+function loadVoices() {
+  if (!window.speechSynthesis) return;
+  cachedVoices = window.speechSynthesis.getVoices();
+}
+
+if (window.speechSynthesis) {
+  loadVoices();
+  window.speechSynthesis.onvoiceschanged = loadVoices;
+}
+
 function speakIndonesian(text) {
   if (!window.speechSynthesis) return;
   window.speechSynthesis.cancel();
+
+  const voices = cachedVoices.length ? cachedVoices : window.speechSynthesis.getVoices();
+  const indoVoice = voices.find(v => {
+    const lang = v.lang.toLowerCase().replace('_', '-');
+    const name = v.name.toLowerCase();
+    return lang.startsWith('id') || lang.startsWith('in-id') || name.includes('indonesia');
+  });
+
   const utter = new SpeechSynthesisUtterance(text);
-  utter.lang  = 'id-ID';
-  const indoVoice = window.speechSynthesis.getVoices().find(v => v.lang.toLowerCase().includes('id'));
+  utter.lang  = indoVoice ? indoVoice.lang : 'id-ID';
   if (indoVoice) utter.voice = indoVoice;
+  utter.rate  = 0.95;
+
   window.speechSynthesis.speak(utter);
 }
 
